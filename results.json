@@ -1,0 +1,108 @@
+{
+  "data_provenance": "Self-created synthetic sample of 8 paired observations, following the assignment's example values.",
+  "study_hours": [
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    5.0
+  ],
+  "quiz_marks": [
+    42.0,
+    48.0,
+    55.0,
+    62.0,
+    68.0,
+    74.0,
+    81.0,
+    88.0
+  ],
+  "study_hours_statistics": {
+    "count": 8,
+    "mean": 2.8125,
+    "median": 2.75,
+    "population_variance": 1.55859375,
+    "sample_variance": 1.78125,
+    "population_std_dev": 1.248436522214886,
+    "sample_std_dev": 1.334634781503914
+  },
+  "quiz_marks_statistics": {
+    "count": 8,
+    "mean": 64.75,
+    "median": 65.0,
+    "population_variance": 225.1875,
+    "sample_variance": 257.35714285714283,
+    "population_std_dev": 15.006248698458919,
+    "sample_std_dev": 16.04235465438733
+  },
+  "dot_product": {
+    "vector_a": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "vector_b": [
+      4.0,
+      5.0,
+      6.0
+    ],
+    "result": 32.0
+  },
+  "paired_observations": {
+    "sample_covariance": 21.303571428571427,
+    "pearson_correlation": 0.9949972141058697,
+    "interpretation": "The sample shows a strong positive linear association: higher study hours are associated with higher quiz marks. Correlation does not establish causation."
+  },
+  "outlier_test": {
+    "original": {
+      "count": 8,
+      "mean": 2.8125,
+      "median": 2.75,
+      "population_variance": 1.55859375,
+      "sample_variance": 1.78125,
+      "population_std_dev": 1.248436522214886,
+      "sample_std_dev": 1.334634781503914
+    },
+    "with_outlier_5_to_25": {
+      "count": 8,
+      "mean": 5.3125,
+      "median": 2.75,
+      "population_variance": 56.24609375,
+      "sample_variance": 64.28125,
+      "population_std_dev": 7.499739578812053,
+      "sample_std_dev": 8.017558855412288
+    }
+  },
+  "constant_vector_test": {
+    "statistics": {
+      "count": 8,
+      "mean": 5.0,
+      "median": 5.0,
+      "population_variance": 0.0,
+      "sample_variance": 0.0,
+      "population_std_dev": 0.0,
+      "sample_std_dev": 0.0
+    },
+    "correlation_with_marks": null,
+    "note": "Correlation is undefined because the constant vector has zero standard deviation."
+  },
+  "gradient_descent": [
+    {
+      "learning_rate": 0.01,
+      "iterations": 1000,
+      "slope": 11.959899729245313,
+      "intercept": 31.112782011497558,
+      "final_mse": 2.2474937343358357
+    },
+    {
+      "learning_rate": 0.1,
+      "iterations": 1000,
+      "slope": 11.95989974937343,
+      "intercept": 31.112781954887232,
+      "final_mse": 2.2474937343358437
+    }
+  ]
+}
